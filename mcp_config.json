@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cards": {
+      "command": "agy-node.cmd",
+      "args": [
+        "${PLUGIN_ROOT}/dist/mcp-server.mjs"
+      ],
+      "tools": {
+        "show_file_actions": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

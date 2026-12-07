@@ -1,0 +1,13 @@
+{
+  "name": "file-opener",
+  "displayName": "对话文件快捷卡片",
+  "version": "2.0.0",
+  "description": "生成或新建本地文件后，自动在回复中渲染内联操作卡片，一键在文件资源管理器中定位（Reveal）或用系统默认应用打开。",
+  "homepage": "https://github.com/ljs700709/agy-file-opener",
+  "repository": "https://github.com/ljs700709/agy-file-opener",
+  "suggestedPrompts": [
+    "帮我生成一个测试文件试一下操作卡片",
+    "用内联卡片显示刚才生成的文件",
+    "给刚才导出的文档弹出快捷打开卡片"
+  ]
+}

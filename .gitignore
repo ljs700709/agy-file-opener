@@ -1,0 +1,13 @@
+# Local runtime allowlist (never commit)
+.allowed-files.json
+
+# Dependencies & OS junk
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & archives
+*.log
+*.tgz
+*.zip
